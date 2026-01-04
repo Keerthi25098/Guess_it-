@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #191d20;
+    color: #110f0f;
+}
+
+.GN {
+    width: 30%;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: rgb(253, 248, 248);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* Input */
+#guessnumber {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    text-align: center;
+    margin-top: 15px;
+}
+
+#guessnumber:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 6px rgba(76,175,80,0.5);
+}
+
+/* Button */
+#btn {
+    margin-top: 15px;
+    padding: 10px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: rgb(39, 53, 53);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#btn:hover {
+    transform: scale(1.05);
+    background-color: rgb(60, 80, 80);
+}
+
+/* Result */
+#result {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Score */
+#score {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* GIF Image */
+.result-img {
+    width: 100px;
+    display: block;
+    margin: 10px auto 0 auto; /* center the image */
+}
